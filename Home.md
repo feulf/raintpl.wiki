@@ -3,6 +3,7 @@
 * error management with Exception
 * sanitize template vars
 * update documentation
+* bug fix for assignment operator = , now {$one=1} is compiled to <?php $one=$this->var['one']=1;?>
 
 ## Version 2.6.4 (maintained)
 

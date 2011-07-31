@@ -1,11 +1,10 @@
-## Version 2.6.5 (in development)
+## Version 2.7 (in development)
 
 * error management with Exception
 * sanitize template vars
-* update documentation
-* bug fix for assignment operator = , now {$one=1} is compiled to <?php $one=$this->var['one']=1;?>
 
-## Version 2.6.4 (maintained)
+## Version 2.6.5 (stable)
+* bug fix for assignment operator = , now {$one=1} is compiled to <?php $one=$this->var['one']=1;?>
 
 ## ToDo / Ideas
 * tag plugins and functions plugins 

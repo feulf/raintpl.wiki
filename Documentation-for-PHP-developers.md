@@ -24,6 +24,7 @@ RainTPL 2 require PHP > 5 to run. The easiest way to install it and learn how it
 ```
 
 ## Configurations
+You can change the default configuration using the ```raintpl::configuration ``` method, here's the list of the possible configurations:
 
 * **tpl_dir**, is the template directory, eg:
 ``` php 

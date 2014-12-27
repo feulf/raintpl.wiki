@@ -25,14 +25,31 @@ RainTPL 2 require PHP > 5 to run. The easiest way to install it and learn how it
 
 ## Configurations
 
-* tpl_dir, is the template directory
-* cache_dir, where it save compiled templates and cache
-* base_url, the absolute base url of your application, eg. ``` php 
+* **tpl_dir**, is the template directory, eg:
+``` php 
+raintpl::configure('tpl_dir', 'templates/'); 
+```
+* **cache_dir**, where it save compiled templates and cache, eg:
+``` php 
+raintpl::configure('cache_dir', 'cache/'); 
+```
+* **base_url**, the absolute base url of your application, eg:
+``` php 
 raintpl::configure('base_url', 'http://www.raintpl.com'); 
 ```
-* tpl_ext, the extension of your templates
-* path_replace, enable/disable the path replace
-* path_replace_list, configure what to replace
-* black_list, configure what command are not allowed
-* check_template_update, enable/disable the control if template was modified by the last compiling
-* php_enabled, enable/disable the use of php tags in your template
+* **tpl_ext**, the extension of your templates, eg:
+``` php 
+raintpl::configure('tpl_ext', 'html'); 
+```
+* **path_replace**, enable/disable the path replace, true or false are possible values, eg:
+``` php 
+raintpl::configure('path_replace', false); 
+```
+* **path_replace_list**, configure what to replace, list an array with the values, eg:
+``` php 
+raintpl::configure('path_replace_list', array( 'img', 'link', 'script' )); 
+```
+* **black_list**, configure what command are not allowed, eg:
+``` php
+raintpl::configure( 'black_list', array('_SESSION') );
+```

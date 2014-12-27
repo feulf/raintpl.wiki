@@ -22,3 +22,15 @@ RainTPL 2 require PHP > 5 to run. The easiest way to install it and learn how it
     $tpl->assign('title','Hello!');
     $tpl->draw('test');
 ```
+
+## Configurations
+
+* tpl_dir, is the template directory
+* cache_dir, where it save compiled templates and cache
+* base_url, the absolute base url of your application (eg. http://www.raintpl.com)
+* tpl_ext, the extension of your templates
+* path_replace, enable/disable the path replace
+* path_replace_list, configure what to replace
+* black_list, configure what command are not allowed
+* check_template_update, enable/disable the control if template was modified by the last compiling
+* php_enabled, enable/disable the use of php tags in your template

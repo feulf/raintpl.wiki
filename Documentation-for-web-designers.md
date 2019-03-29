@@ -1,5 +1,5 @@
 RainTPL is an easy PHP template engine, it loads simple HTML templates with tags.
-A template can looks as the following index.html file:
+A template can look as the following index.html file:
 ``` html
     <!DOCTYPE html>
     <html>
@@ -12,7 +12,7 @@ A template can looks as the following index.html file:
     </html>
 ```
 
-By default the template are saved into the themes folder, which can be changed in the configuration.
+By default the templates are saved into the themes folder, which can be changed in the configuration.
 
 ## Tags
 * {$variable}
@@ -46,7 +46,7 @@ You can access array elements using the ```.``` operator and object properties u
 ```
 
 ### modifiers and operations on variables
-You can execute mathematical operations with variables, assignment and even add modifiers. Modifiers are function executed on the variables
+You can execute mathematical operations with variables, assignment and even add modifiers. Modifiers are function executed on the variables.
 
 **example**
 ``` html
@@ -72,7 +72,7 @@ You can access the constants defined in the PHP code using the tag {#constant#}
 ```
 
 ## {include="template"}
-With this tag you can include external template as blocks, for example you can include the header and the footer:
+With this tag you can include external templates as blocks, for example you can include the header and the footer:
 
 **example**
 ``` html
@@ -86,7 +86,7 @@ With this tag you can include external template as blocks, for example you can i
 _note: you can use a variable to dynamically load a template, for example ``{include="$page"}``_
 
 
-##{if="expression"}
+## {if="expression"}
 Checks an expression and print the code between {if}{else} if the condition is true or {else}{/if} if the condition is false:
 
 **example**
@@ -99,8 +99,8 @@ Checks an expression and print the code between {if}{else} if the condition is t
 ```
 
 
-##{loop="$var"}
-This tag allow to loop thru the value of arrays or objects. 
+## {loop="$var"}
+This tag allows to loop thru the value of arrays or objects. 
 
 **example**
 ``` html
@@ -120,16 +120,16 @@ This tag allow to loop thru the value of arrays or objects.
     </ul>
 ```
 
-Between {loop} and {/loop} few variables take special values such as:
+Between {loop} and {/loop} a few variables take special values such as:
 * {$key}, the key of the current element of the array
 * {$value}, the value of the current element of the array
 * {$counter}, count the loops starting from 0 increasing each time by 1
 
-Also between {loop} and {/loop} allows you use:
-* {break}, for terminate the loop
-* {continue}, for continue into the loop
+Also between {loop} and {/loop} allows you to use:
+* {break}, to terminate the loop
+* {continue}, to continue into the loop
 
-## {function="function name"}
+## {function="function_name()"}
 Use this tag to execute a PHP function and print the result. You can pass strings, numbers and variables as parameters.
 
 **example**
@@ -174,19 +174,19 @@ Everything between {noparse} and {/noparse} won't be compiled:
 ```
 
 ## {autoescape="off"}
-By default autoescape is on, but you can use to scape HTML code:
+By default autoescape is on, but you can use {autoescape} to turn it off to output HTML code:
 
 **example**
 ``` txt
     {autoescape="off"}{$safe_variable}{/autoescape}
 ```
-if autoscapes is off, the result is:
+if autoescape is off, the result is:
 
 **output**
 ``` txt
     <script>console.log('this is safe')</script>
 ```
-but if you not use autoscape, and if has the default value on, the result is this:
+but if you don't use {autoescape}, and it has the default value on, the result is this:
 
 **output**
 ``` txt
